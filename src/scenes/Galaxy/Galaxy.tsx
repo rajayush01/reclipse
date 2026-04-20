@@ -159,7 +159,7 @@ export function Galaxy() {
       sceneKey: sceneKey,
       timeline: tl,
       onComplete: () => {
-        endTransition();
+        endTransition(true); 
         window.dispatchEvent(new Event("galaxy-zoom-complete"));
       },
       backwards: backwards,
