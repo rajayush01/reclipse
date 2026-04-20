@@ -17,7 +17,7 @@ import "./Land.css";
 import GalaxyScene from "@/scenes/Galaxy/GalaxyScene";
 import ErrorBoundary from "@/ui/ErrorBoundary";
 // import ReclipseEntry from "@/scenes/Reclipse/ReclipseEntry";
-import Home from "./Home";
+// import Home from "./Home";
 
 function AppContent() {
   const { currentScene, loadingProgress } = useSceneStore();
@@ -77,7 +77,7 @@ function AppContent() {
           <NavigationHint />
           {/* <ZoomProgressIndicator /> */}
           <SceneTextComponent />
-          <Home />
+          {/* <ReclipseEntry /> */}
           {/* <GitHubLink /> */}
         </>
       )}

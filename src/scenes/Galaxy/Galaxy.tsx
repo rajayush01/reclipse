@@ -158,7 +158,10 @@ export function Galaxy() {
     const animation = createNavigationAnimation({
       sceneKey: sceneKey,
       timeline: tl,
-      onComplete: endTransition,
+      onComplete: () => {
+        endTransition();
+        window.dispatchEvent(new Event("galaxy-zoom-complete"));
+      },
       backwards: backwards,
       zoomDirections: { in: true, out: false },
     });
