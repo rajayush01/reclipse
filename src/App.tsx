@@ -195,7 +195,7 @@ function App() {
     >
       <Routes>
         {/* Land page without layout */}
-        <Route path="/" element={<Land />} />
+        <Route path="/" element={<Home />} />
         
         {/* All other pages with MainLayout */}
         <Route
